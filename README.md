@@ -10,7 +10,7 @@ Change a backup schedule, give the agent a stale summary, and inspect the origin
 uvx elephas-mcp rescue
 ```
 
-[Try nine handoffs](https://github.com/roldychn/elephas/tree/main/docs/try) · [Inspect all 20 answers from a local Qwen run](https://github.com/roldychn/elephas/blob/main/docs/benchmarks/recovery.md) · [Contribute a failure case](https://github.com/roldychn/elephas/issues/new?template=memory-case.yml)
+[Try nine handoffs](https://roldychn.github.io/elephas/) · [Inspect all 20 answers from a local Qwen run](https://github.com/roldychn/elephas/blob/main/docs/benchmarks/recovery.md) · [Contribute a failure case](https://github.com/roldychn/elephas/issues/new?template=memory-case.yml)
 
 ## Core Projects
 
